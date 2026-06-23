@@ -41,7 +41,7 @@ export default function WhatsAppPage() {
       <div className="card mt-6">
         <h3 className="font-semibold">Webhook URL</h3>
         <code className="mt-2 block rounded bg-slate-100 p-3 text-sm">
-          {import.meta.env.VITE_SERVER_URL || 'http://localhost:5000'}/webhook/whatsapp
+          {import.meta.env.VITE_SERVER_URL || 'https://botback-1uh7.onrender.com'}/webhook/whatsapp
         </code>
         <p className="mt-2 text-xs text-slate-500">Add this URL in Meta Developer Console → WhatsApp → Configuration</p>
       </div>
